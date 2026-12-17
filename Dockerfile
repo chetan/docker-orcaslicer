@@ -53,7 +53,7 @@ RUN \
     libwx-perl && \
   echo "**** install orcaslicer from appimage ****" && \
   if [ -z ${ORCASLICER_VERSION+x} ]; then \
-    ORCASLICER_VERSION=$(curl -sX GET "https://api.github.com/repos/OrcaSlicer/OrcaSlicer/releases/latest" \
+    ORCASLICER_VERSION=$(curl -sX GET "https://api.github.com/repos/MaxEllis/OrcaSlicer/releases/latest" \
     | jq -r '.tag_name'); \
   fi && \
 # Replaced github release w/ mcp capable version (MaxEllis fork of OrcaSlicer)
